@@ -81,3 +81,24 @@ Whether you're a developer building **mobile AI applications**, a privacy-consci
 
 ---
 
+## 📥 Download Now
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.chaterminal.mobilellm">
+    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="300">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.chaterminal.mobilellm">
+    <img src="https://img.shields.io/badge/🚀_Download_Mobile_LM_Server_on_Google_Play-4285F4?style=for-the-badge&logo=google-play&logoColor=white&labelColor=34A853" alt="Download Mobile LM Server on Google Play">
+  </a>
+</p>
+
+<p align="center">
+  <b>⭐ Star this repo</b> if you find Mobile LM Server useful! <br>
+  <sub>Join the on-device AI revolution — run LLMs locally on your Android device, privately and offline.</sub>
+</p>
+
+---
+
