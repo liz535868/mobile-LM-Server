@@ -55,4 +55,3 @@ Mobile LM Server brings AI computation to the edge:
 
 ---
 
-## 🏗 Architecture
